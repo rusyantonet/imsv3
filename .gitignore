@@ -21,5 +21,7 @@ yarn-error.log
 /.nova
 /.vscode
 /.zed
+/.deploy
+/production-build
 *.zip
-*.zip:Zone.Identifier
+*:Zone.Identifier
