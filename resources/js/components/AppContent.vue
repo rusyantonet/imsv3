@@ -2,7 +2,7 @@
 import { SidebarInset } from '@/components/ui/sidebar';
 import { computed } from 'vue';
 
-interface Props {
+interface  {
     variant?: 'header' | 'sidebar';
     class?: string;
 }
